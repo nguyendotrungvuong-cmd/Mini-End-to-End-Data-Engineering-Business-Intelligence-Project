@@ -1,6 +1,6 @@
 # PharmaScope – Pharmaceutical Market Intelligence
 
-Dự án Data Engineering và Business Intelligence đầu tay, xây dựng quy trình thu thập, chuẩn hóa và phân tích danh mục sản phẩm từ website nhà thuốc Long Châu bằng Python, Playwright và Power BI.
+Dự án Mini Data Engineering và Business Intelligence đầu tay, xây dựng quy trình thu thập, chuẩn hóa và phân tích danh mục sản phẩm từ website nhà thuốc Long Châu bằng Python, Playwright và Power BI.
 
 ## Mục tiêu
 
